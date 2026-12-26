@@ -1,0 +1,20 @@
+[
+  {
+    "call": "tke([-7.0, -1.0, 0.0, 1.0, 2.0], [7.0, 1.0, 0.0, -1.0, -2.0], [-14.0, -2.0, 0.0, 2.0, 4.0])",
+    "expected": 30.0,
+    "tolerance": 0.001,
+    "how": "Own calculation from equation 18.28a. mean(u) = -5/5 = -1, so u' = -6, 0, 1, 2, 3 and mean(u'^2) = (36 + 0 + 1 + 4 + 9)/5 = 10. v = -u gives mean(v'^2) = 10. w = 2u gives mean(w'^2) = 4*10 = 40. TKE/m = 1/2 * (10 + 10 + 40) = 30 m2/s2."
+  },
+  {
+    "call": "tke([3.2, 2.9, 3.6, 3.1, 2.7], [0.4, -0.1, 0.2, 0.5, -0.5], [0.1, -0.2, 0.15, -0.05, 0.0])",
+    "expected": 0.1195,
+    "tolerance": 0.001,
+    "how": "Own calculation from equation 18.28a, a light wind record in m/s. mean(u) = 3.1, u' = 0.1, -0.2, 0.5, 0.0, -0.4, mean(u'^2) = (0.01 + 0.04 + 0.25 + 0 + 0.16)/5 = 0.092. mean(v) = 0.1, v' = 0.3, -0.2, 0.1, 0.4, -0.6, mean(v'^2) = (0.09 + 0.04 + 0.01 + 0.16 + 0.36)/5 = 0.132. mean(w) = 0, mean(w'^2) = (0.01 + 0.04 + 0.0225 + 0.0025 + 0)/5 = 0.015. TKE/m = 1/2 * (0.092 + 0.132 + 0.015) = 0.1195 m2/s2."
+  },
+  {
+    "call": "tke([0.5, -0.5, 0.5, -0.5], [0.2, -0.2, 0.2, -0.2], [0.1, -0.1, 0.1, -0.1], perturbation=True)",
+    "expected": 0.15,
+    "tolerance": 0.001,
+    "how": "Own calculation from equation 18.28a with perturbations given directly. mean(u'^2) = 0.25, mean(v'^2) = 0.04, mean(w'^2) = 0.01. TKE/m = 1/2 * 0.30 = 0.15 m2/s2."
+  }
+]

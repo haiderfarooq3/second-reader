@@ -1,0 +1,18 @@
+{
+  "id": "L03",
+  "package": "statsmodels",
+  "licence": "BSD 3-Clause (stated in the file header)",
+  "fix": "https://github.com/statsmodels/statsmodels/commit/0fc9661d82e0d528e99f87e5385e6ca622c77521",
+  "issue": "https://github.com/statsmodels/statsmodels/issues/10269",
+  "year": 2026,
+  "release_with_fix": "Not in 0.15.0 (27 August 2026), the newest release on 24 December 2026. The fix is on the main branch.",
+  "what_was_wrong": "In the cubic equation for the restricted estimates the linear coefficient used the number of successes of group 2 where the sample size of group 2 belongs.",
+  "kind_of_mistake": "wrong variable (count instead of sample size)",
+  "size_of_error": "Test statistic -1.878 instead of -1.960 (4%) at the published upper limit for 56/70 versus 48/80, restricted estimate 0.149 instead of 0.200 (26%) in the hand example. Looks completely plausible. No error when the null difference is 0.",
+  "docstring_shows_formula": "No. The docstring only says that constrained estimates are used.",
+  "changes_for_standalone": "Only the branch for a difference of proportions is kept (ratio and odds ratio left out, so the compare argument is gone). numpy replaced by math, with two small helpers that return nan outside the domain as numpy does. The normal p-value uses math.erfc. The result class is a small tuple with attributes. About 67 lines of code without docstrings.",
+  "confidence": "high",
+  "confidence_reason": "Diff and old source read. The closed form in the SAS manual was re-derived from the likelihood equation, a separate bisection gives the same estimates, and the published Newcombe limits give a statistic of 1.96 with the fixed version only.",
+  "checked": "07:48, buggy misses 5 of 5, fixed meets 5 of 5",
+  "later": "The fixed version here is the one from 19 September 2026. For symmetric samples it returns nan, because np.sign(q) is 0 when q is exactly 0. The project repaired that on 1 October 2026: https://github.com/statsmodels/statsmodels/commit/5cc7275739"
+}

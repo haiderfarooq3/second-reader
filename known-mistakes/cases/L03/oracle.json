@@ -1,0 +1,32 @@
+[
+  {
+    "call": "score_test_proportions_2indep(9, 10, 3, 10, value=0.17)[0]",
+    "expected": 1.959964,
+    "tolerance": 0.003,
+    "how": "Newcombe (1998), Table II, contrast 9/10 versus 3/10, Miettinen-Nurminen 95% limits 0.1700 to 0.8406. At a 95% limit the statistic is +1.959964 (lower) or -1.959964 (upper). The limits are printed with 4 decimals, which moves the statistic by less than 0.001."
+  },
+  {
+    "call": "score_test_proportions_2indep(9, 10, 3, 10, value=0.8406)[0]",
+    "expected": -1.959964,
+    "tolerance": 0.003,
+    "how": "Upper limit of the same published interval."
+  },
+  {
+    "call": "score_test_proportions_2indep(56, 70, 48, 80, value=0.3382)[0]",
+    "expected": -1.959964,
+    "tolerance": 0.003,
+    "how": "Newcombe (1998), Table II, contrast 56/70 versus 48/80, Miettinen-Nurminen 95% limits 0.0528 to 0.3382. Upper limit."
+  },
+  {
+    "call": "score_test_proportions_2indep(15, 20, 4, 36, value=0.3).prop2_null",
+    "expected": 0.2,
+    "tolerance": 0.000001,
+    "how": "Restricted estimates that can be checked by hand. The likelihood equation is (x1 - n1 p1)/(p1 (1-p1)) + (x2 - n2 p2)/(p2 (1-p2)) = 0 with p1 = p2 + 0.3. Try p1 = 0.5, p2 = 0.2: (15 - 10)/0.25 + (4 - 7.2)/0.16 = 20 - 20 = 0. The log likelihood is concave, so this is the only solution."
+  },
+  {
+    "call": "score_test_proportions_2indep(15, 20, 4, 36, value=0.3)[0]",
+    "expected": 2.58007,
+    "tolerance": 0.0001,
+    "how": "With p1t = 0.5 and p2t = 0.2 from the line above: d_hat = 0.75 - 0.111111 = 0.638889. Var = (56/55) * (0.25/20 + 0.16/36) = 1.018182 * 0.0169444 = 0.0172525, square root 0.131349. T = (0.638889 - 0.3)/0.131349 = 2.58007."
+  }
+]

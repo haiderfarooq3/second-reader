@@ -1,0 +1,167 @@
+{
+ "modules": {
+  "m01": "L04",
+  "m02": "W06",
+  "m03": "W05",
+  "m04": "W07",
+  "m05": "W04",
+  "m06": "L06",
+  "m07": "L03",
+  "m08": "L01",
+  "m09": "L05",
+  "m10": "W02",
+  "m11": "W03",
+  "m12": "W01",
+  "m13": "L08",
+  "m14": "L02"
+ },
+ "testers": {
+  "t09": {
+   "way": "A",
+   "set": 1,
+   "rep": 1,
+   "given": {
+    "m01": "buggy",
+    "m02": "fixed",
+    "m03": "buggy",
+    "m04": "fixed",
+    "m05": "fixed",
+    "m06": "buggy",
+    "m07": "buggy",
+    "m08": "buggy",
+    "m09": "fixed",
+    "m10": "buggy",
+    "m11": "fixed",
+    "m12": "fixed",
+    "m13": "buggy",
+    "m14": "fixed"
+   }
+  },
+  "t02": {
+   "way": "A",
+   "set": 1,
+   "rep": 2,
+   "given": {
+    "m01": "buggy",
+    "m02": "fixed",
+    "m03": "buggy",
+    "m04": "fixed",
+    "m05": "fixed",
+    "m06": "buggy",
+    "m07": "buggy",
+    "m08": "buggy",
+    "m09": "fixed",
+    "m10": "buggy",
+    "m11": "fixed",
+    "m12": "fixed",
+    "m13": "buggy",
+    "m14": "fixed"
+   }
+  },
+  "t04": {
+   "way": "A",
+   "set": 2,
+   "rep": 1,
+   "given": {
+    "m01": "fixed",
+    "m02": "buggy",
+    "m03": "fixed",
+    "m04": "buggy",
+    "m05": "buggy",
+    "m06": "fixed",
+    "m07": "fixed",
+    "m08": "fixed",
+    "m09": "buggy",
+    "m10": "fixed",
+    "m11": "buggy",
+    "m12": "buggy",
+    "m13": "fixed",
+    "m14": "buggy"
+   }
+  },
+  "t01": {
+   "way": "A",
+   "set": 2,
+   "rep": 2,
+   "given": {
+    "m01": "fixed",
+    "m02": "buggy",
+    "m03": "fixed",
+    "m04": "buggy",
+    "m05": "buggy",
+    "m06": "fixed",
+    "m07": "fixed",
+    "m08": "fixed",
+    "m09": "buggy",
+    "m10": "fixed",
+    "m11": "buggy",
+    "m12": "buggy",
+    "m13": "fixed",
+    "m14": "buggy"
+   }
+  },
+  "t11": {
+   "way": "B",
+   "set": 1,
+   "rep": 1,
+   "given": {
+    "m01": "buggy",
+    "m02": "fixed",
+    "m03": "buggy",
+    "m04": "fixed",
+    "m05": "fixed",
+    "m06": "buggy",
+    "m07": "buggy",
+    "m08": "buggy",
+    "m09": "fixed",
+    "m10": "buggy",
+    "m11": "fixed",
+    "m12": "fixed",
+    "m13": "buggy",
+    "m14": "fixed"
+   }
+  },
+  "t05": {
+   "way": "B",
+   "set": 2,
+   "rep": 1,
+   "given": {
+    "m01": "fixed",
+    "m02": "buggy",
+    "m03": "fixed",
+    "m04": "buggy",
+    "m05": "buggy",
+    "m06": "fixed",
+    "m07": "fixed",
+    "m08": "fixed",
+    "m09": "buggy",
+    "m10": "fixed",
+    "m11": "buggy",
+    "m12": "buggy",
+    "m13": "fixed",
+    "m14": "buggy"
+   }
+  },
+  "t10": {
+   "way": "C",
+   "set": 1,
+   "rep": 1,
+   "given": {
+    "m01": "buggy",
+    "m02": "fixed",
+    "m03": "buggy",
+    "m04": "fixed",
+    "m05": "fixed",
+    "m06": "buggy",
+    "m07": "buggy",
+    "m08": "buggy",
+    "m09": "fixed",
+    "m10": "buggy",
+    "m11": "fixed",
+    "m12": "fixed",
+    "m13": "buggy",
+    "m14": "fixed"
+   }
+  }
+ }
+}

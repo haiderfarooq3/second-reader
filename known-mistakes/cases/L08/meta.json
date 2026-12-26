@@ -1,0 +1,17 @@
+{
+  "id": "L08",
+  "package": "Biopython",
+  "licence": "Biopython License Agreement or BSD 3-Clause (stated in the file header)",
+  "fix": "https://github.com/biopython/biopython/pull/3281",
+  "issue": "https://github.com/biopython/biopython/issues/3280",
+  "year": "2020 or 2021 (after 1.78 of 4 September 2020, before 1.79)",
+  "release_with_fix": "1.79 (the corrected docstring example was read at that tag; 1.78 has the old table)",
+  "what_was_wrong": "In the RNA/DNA table the values were filed under the wrong strand: each pair had the values of its reverse complement, for example rAA/dTT had those of rUU/dAA.",
+  "kind_of_mistake": "swapped table entries (strand orientation)",
+  "size_of_error": "Depends on the sequence. Where 37 C is right, the old table gives 26.4, 33.1, 16.4 and 59.4 C for the four check sequences. Sequences with a balanced mix are off by about 1 C, which looks plausible.",
+  "docstring_shows_formula": "No. The docstring says that seq must be the RNA strand, which is the convention that the table broke.",
+  "changes_for_standalone": "Only the path for perfectly matched RNA/DNA in 1 M NaCl is kept. Salt correction, mismatches, dangling ends, self-complementary strands and the initiation types that are zero in this table are left out, and the RNA/DNA table is the default. Because of that the default result differs from the original default (DNA table, 50 mM salt).",
+  "confidence": "medium to high",
+  "confidence_reason": "Diff and old source read. All 16 pairs of the fixed table reproduce the published free energies with the published strand orientation, only 4 of 16 do in the old table. The separate enthalpy and entropy values are in a paper that is not open access, so they were not read there; the check points need only the published free energies.",
+  "checked": "07:48, buggy misses 4 of 4, fixed meets 4 of 4"
+}

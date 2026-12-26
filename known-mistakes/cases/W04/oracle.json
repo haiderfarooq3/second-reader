@@ -1,0 +1,32 @@
+[
+  {
+    "call": "exponential(0.01)",
+    "expected": 6.11657,
+    "tolerance": 0.01,
+    "how": "Printed value: Hardy 1998, page 3, the vapour pressure at the triple point of water (273.16 K = 0.01 degC) is 611.657 Pa = 6.11657 hPa."
+  },
+  {
+    "call": "exponential(20.0)",
+    "expected": 23.393,
+    "tolerance": 0.07,
+    "how": "Printed table: water at 20 degC has a vapour pressure of 2.3393 kPa = 23.393 hPa (FluidProps table, computed from the IAPWS-95 equation of state, https://fluidprops.com/fluids/water/vapor-pressure)."
+  },
+  {
+    "call": "exponential(25.0)",
+    "expected": 31.699,
+    "tolerance": 0.1,
+    "how": "Printed table: water at 25 degC has a vapour pressure of 3.1699 kPa = 31.699 hPa (same table, IAPWS-95)."
+  },
+  {
+    "call": "exponential(40.0)",
+    "expected": 73.849,
+    "tolerance": 0.2,
+    "how": "Printed table: water at 40 degC has a vapour pressure of 7.3849 kPa = 73.849 hPa (same table, IAPWS-95)."
+  },
+  {
+    "call": "exponential(60.0)",
+    "expected": 199.464,
+    "tolerance": 0.5,
+    "how": "Printed table: water at 60 degC has a vapour pressure of 19.9464 kPa = 199.464 hPa (same table, IAPWS-95)."
+  }
+]

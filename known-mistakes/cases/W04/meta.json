@@ -1,0 +1,22 @@
+{
+  "id": "W04",
+  "package": "pythermalcomfort",
+  "licence": "MIT",
+  "fix": "https://github.com/pythermalcomfort/pythermalcomfort/pull/376",
+  "issue": "https://github.com/pythermalcomfort/pythermalcomfort/issues/372",
+  "year": 2026,
+  "release_with_fix": "v4.4.3 (2026-09-14)",
+  "what_was_wrong": "The vapour pressure equation needs ln(T), but the code used log1p, which is ln(1 + T).",
+  "kind_of_mistake": "wrong log function",
+  "error_at_normal_input": "The vapour pressure was 0.9 % too high at every normal air temperature (31.99 instead of 31.70 hPa at 25 degC). In the heat stress index that uses it, the project gives 0.03 degC at 25 degC and 50 % humidity and about 0.7 degC at 40 degC and 80 % humidity.",
+  "docstring_shows_formula": "no docstring in the original",
+  "standalone_changes": [
+    "this helper sat inside the function for the heat stress index UTCI; here it stands at the top level of the file",
+    "one line of docstring with the units, because the original had none",
+    "math instead of numpy, single numbers instead of arrays"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the change and the changelog entry. Hardy's paper gives ln T, and the fixed version hits the triple point pressure and four values of a separate steam table (IAPWS-95) to 0.02 % or better.",
+  "checked": "07:58, buggy misses 5 of 5, fixed meets 5 of 5",
+  "old_tests": "The project's own tests had wrong numbers built in: 76.4 and 110.7 became 76.3 and 110.5 with the fix."
+}

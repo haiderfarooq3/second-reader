@@ -1,0 +1,20 @@
+[
+  {
+    "call": "calculate_humidex(303.15, 288.15)",
+    "expected": 33.976,
+    "tolerance": 0.05,
+    "how": "Own calculation from the formula in the glossary of Environment and Climate Change Canada. Air 30 degC, dew point 15 degC = 288.15 K. 5417.7530 * (1/273.15 - 1/288.15) = 5417.7530 * 0.000190577 = 1.032501. e = 6.11 * exp(1.032501) = 6.11 * 2.808081 = 17.157 hPa. h = 0.5555 * (17.157 - 10) = 3.976. Humidex = 30 + 3.976 = 33.976 degC."
+  },
+  {
+    "call": "calculate_humidex(308.15, 298.15)",
+    "expected": 47.351,
+    "tolerance": 0.05,
+    "how": "Same formula. Air 35 degC, dew point 25 degC = 298.15 K. 5417.7530 * (1/273.15 - 1/298.15) = 5417.7530 * 0.000306976 = 1.663119. e = 6.11 * exp(1.663119) = 6.11 * 5.275739 = 32.235 hPa. h = 0.5555 * 22.235 = 12.351. Humidex = 47.351 degC."
+  },
+  {
+    "call": "calculate_humidex(295.15, 283.15)",
+    "expected": 23.283,
+    "tolerance": 0.05,
+    "how": "Same formula. Air 22 degC, dew point 10 degC = 283.15 K. 5417.7530 * (1/273.15 - 1/283.15) = 5417.7530 * 0.000129295 = 0.700489. e = 6.11 * exp(0.700489) = 6.11 * 2.014738 = 12.310 hPa. h = 0.5555 * 2.310 = 1.283. Humidex = 23.283 degC."
+  }
+]

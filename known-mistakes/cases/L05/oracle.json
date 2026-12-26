@@ -1,0 +1,26 @@
+[
+  {
+    "call": "compute_lexdiv_dfm_stats([1, 1, 1, 1, 1, 1, 1, 1, 1, 1])",
+    "expected": 0.0,
+    "tolerance": 0.001,
+    "how": "Example in Tanaka-Ishii and Aihara (2015), section 2.1.1: 10 words, all different, S2 = 10. S1 = N = 10. K = 10^4 * (10 - 10) / 10^2 = 0."
+  },
+  {
+    "call": "compute_lexdiv_dfm_stats([10])",
+    "expected": 9000.0,
+    "tolerance": 0.001,
+    "how": "Example in the same section: 10 words, all the same, S2 = 100. S1 = 10. K = 10^4 * (100 - 10) / 10^2 = 9000."
+  },
+  {
+    "call": "compute_lexdiv_dfm_stats([1, 1, 1, 2, 2, 3])",
+    "expected": 1000.0,
+    "tolerance": 0.001,
+    "how": "Own calculation from the formula. N = 3*1 + 2*2 + 1*3 = 10. S2 = 3*1^2 + 2*2^2 + 1*3^2 = 3 + 8 + 9 = 20. K = 10^4 * (20 - 10) / 10^2 = 1000."
+  },
+  {
+    "call": "compute_lexdiv_dfm_stats([5, 4, 3, 2, 1])",
+    "expected": 1777.7778,
+    "tolerance": 0.001,
+    "how": "Own calculation from the formula. N = 15. S2 = 25 + 16 + 9 + 4 + 1 = 55. K = 10^4 * (55 - 15) / 15^2 = 400000 / 225 = 1777.7778."
+  }
+]

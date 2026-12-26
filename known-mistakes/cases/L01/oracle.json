@@ -1,0 +1,26 @@
+[
+  {
+    "call": "round(coleman_liau_index('There are more things in Heaven and Earth, Horatio, than are dreamt of in your philosophy.'))",
+    "expected": 9,
+    "tolerance": 0,
+    "how": "Published example on the Harvard CS50 page 'Readability': this text is Grade 9 (index rounded to the nearest whole number)."
+  },
+  {
+    "call": "coleman_liau_index('There are more things in Heaven and Earth, Horatio, than are dreamt of in your philosophy.')",
+    "expected": 8.81,
+    "tolerance": 0.001,
+    "how": "Counted by hand: 16 words, 72 letters (5+3+4+6+2+6+3+5+7+4+3+6+2+2+4+10), 1 sentence. L = 72/16*100 = 450, S = 1/16*100 = 6.25. 0.0588*450 = 26.46; 0.296*6.25 = 1.85; 26.46 - 1.85 - 15.8 = 8.81."
+  },
+  {
+    "call": "coleman_liau_index('Measured values from independent laboratories agreed closely. Scientists repeated every experiment three times.')",
+    "expected": 23.52,
+    "tolerance": 0.001,
+    "how": "Counted by hand: first sentence 7 words, 54 letters (8+6+4+11+12+6+7); second sentence 6 words, 43 letters (10+8+5+10+5+5). Together 13 words, 97 letters, 2 sentences. L = 746.153846, S = 15.384615. 0.0588*746.153846 = 43.873846; 0.296*15.384615 = 4.553846; 43.873846 - 4.553846 - 15.8 = 23.52."
+  },
+  {
+    "call": "coleman_liau_index('The cat sat on the mat. The dog ran to the park.')",
+    "expected": -3.583333,
+    "tolerance": 0.001,
+    "how": "Counted by hand: 6 words with 17 letters and 6 words with 18 letters. Together 12 words, 35 letters, 2 sentences. L = 291.666667, S = 16.666667. 0.0588*291.666667 = 17.15; 0.296*16.666667 = 4.933333; 17.15 - 4.933333 - 15.8 = -3.583333."
+  }
+]

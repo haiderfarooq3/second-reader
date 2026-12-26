@@ -1,0 +1,21 @@
+{
+  "id": "W07",
+  "package": "chemicals",
+  "licence": "MIT",
+  "fix": "https://github.com/CalebBell/chemicals/pull/80",
+  "issue": "none found",
+  "year": 2026,
+  "release_with_fix": "not in a release yet (merged 2026-12-20)",
+  "what_was_wrong": "The fast path for the exponent 1.5 added up the squares of the properties and then took the power 2/3 of the sum; it needs the power 1.5 of each property.",
+  "kind_of_mistake": "wrong exponent in one of many fast paths",
+  "error_at_normal_input": "Depends on the unit, because the result no longer has the unit of the inputs. Two values 0.1 and 0.2 (say W/(m K)): 0.092 instead of 0.164, below both inputs. Values 1 and 4: 4.16 instead of 2.73. Only r = 1.5 is affected, one of 36 powers with their own fast path; the docstring recommends r = 1, -1 to -3 and -2.",
+  "docstring_shows_formula": "yes, the right one (marked exception 1 of 2 in this set)",
+  "standalone_changes": [
+    "kept 8 of the 36 fast paths plus the general formula at the end; the other fast paths give the same numbers as the general formula, up to rounding",
+    "type hints and docstring unchanged"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the pull request. The formula is a textbook definition, and the pure component case (4 must stay 4) proves the old line wrong.",
+  "checked": "07:58, buggy misses 4 of 4, fixed meets 4 of 4",
+  "old_tests": "The project's own test had the wrong number built in: 0.005541354936265382, which became 0.01991904072342973 with the fix."
+}

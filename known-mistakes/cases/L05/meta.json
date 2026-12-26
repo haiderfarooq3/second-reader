@@ -1,0 +1,17 @@
+{
+  "id": "L05",
+  "package": "quanteda.textstats (R)",
+  "licence": "GPL-3 (stated in the DESCRIPTION file)",
+  "fix": "https://github.com/quanteda/quanteda.textstats/pull/47",
+  "issue": "https://github.com/quanteda/quanteda.textstats/issues/46",
+  "year": 2021,
+  "release_with_fix": "0.95 (named in the NEWS file of that release; 0.94.1 has the old code)",
+  "what_was_wrong": "The term -1/N was missing in Yule's K, so every value was too high by 10000/N.",
+  "kind_of_mistake": "missing term",
+  "size_of_error": "Always +10000/N: 2000 instead of 1000 for a text of 10 words, about +12% for a chapter of 755 words (126 instead of 113). Plausible for longer texts.",
+  "docstring_shows_formula": "Not in the internal function that is carried over here. The help page of the exported R function does show the right formula with -1/N.",
+  "changes_for_standalone": "Carried over from R to Python line by line: the K branch of compute_lexdiv_dfm_stats for one document, given as a list of word counts. The frequency table is a Counter. The other measures (TTR, C, R, D and so on) are left out. The name of the function is kept.",
+  "confidence": "high",
+  "confidence_reason": "Diff, old source and release notes read. Formula and a small example are in an open access paper. Only caveat: the code is a port from R, not the original text.",
+  "checked": "07:48, buggy misses 4 of 4, fixed meets 4 of 4"
+}

@@ -1,0 +1,1 @@
+sign inside the exponent of (1 + z), docstring too

@@ -1,0 +1,22 @@
+{
+  "id": "W03",
+  "package": "xclim",
+  "licence": "Apache-2.0",
+  "fix": "https://github.com/Ouranosinc/xclim/pull/2273",
+  "issue": "https://github.com/Ouranosinc/xclim/issues/2272",
+  "year": 2025,
+  "release_with_fix": "v0.60.0",
+  "what_was_wrong": "On days with the mean below and the maximum above the base temperature, the code used a quarter of the daily temperature range, (Tmax - Tmin)/4, instead of a quarter of the part above the base, (Tmax - Tbase)/4.",
+  "kind_of_mistake": "wrong term in one of four branches",
+  "error_at_normal_input": "A day from 12 to 24 degC with a mean of 18 degC and base 22 degC: 3.0 instead of 0.5 degree days, six times too high. In the project's own test series the yearly sum went from 183.25 to 91.0 after the fix. Always too high, and the numbers look normal.",
+  "docstring_shows_formula": "no; the comment above the code shows the same wrong term",
+  "standalone_changes": [
+    "plain lists of daily values instead of xarray, one sum over all days instead of a sum per year or month (the freq argument is gone)",
+    "temperatures in degC throughout, so the unit conversion is gone",
+    "the comment above the code is kept as it was"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the change in the pull request and the released code of v0.60.0. The table in Nature Communications gives the fixed term.",
+  "checked": "07:58, buggy misses 4 of 4, fixed meets 4 of 4",
+  "old_tests": "The project's own test had the wrong number built in: a yearly sum of 183.25, which became 91.0 with the fix."
+}

@@ -1,0 +1,1743 @@
+[
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m01",
+  "case": "L04",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_density_scale_closed_form_with_wz",
+    "test_density_scale_matches_integral_of_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_w_is_linear_in_redshift",
+    "test_defaults_are_a_cosmological_constant",
+    "test_density_scale_is_one_today",
+    "test_density_scale_constant_w"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_density_scale_closed_form_with_wz": "12.676130931222719",
+   "test_density_scale_matches_integral_of_w": "(1.9443322409954242, 1.195256094647252)"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m02",
+  "case": "W06",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 3,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_minus_20_degrees_30_kmh",
+    "test_wind_of_one_kmh",
+    "test_linear_in_temperature"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_other_published_table_values",
+    "test_zero_celsius_leaves_only_wind_terms",
+    "test_more_wind_feels_colder"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m03",
+  "case": "W05",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_published_value_30_degrees_dewpoint_15",
+    "test_published_value_35_degrees_dewpoint_25",
+    "test_equals_air_temperature_at_10_hpa",
+    "test_dewpoint_at_freezing"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_one_kelvin_of_air_temperature_adds_one",
+    "test_moisture_part_scales_with_vapour_pressure"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_published_value_30_degrees_dewpoint_15": "29.53092201222404",
+   "test_published_value_35_degrees_dewpoint_25": "42.90640717228797",
+   "test_equals_air_temperature_at_10_hpa": "20.555000000000007",
+   "test_dewpoint_at_freezing": "13.394105000000025"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m04",
+  "case": "W07",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_every_shortcut_agrees_with_the_general_formula",
+    "test_equal_components_give_the_same_property",
+    "test_result_increases_with_r"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_docstring_example",
+    "test_arithmetic_mean",
+    "test_harmonic_mean",
+    "test_square_and_cube",
+    "test_half_powers"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m05",
+  "case": "W04",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 3,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_at_zero_celsius",
+    "test_at_room_temperatures",
+    "test_in_the_heat",
+    "test_near_boiling_point"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_supercooled_water_at_minus_20",
+    "test_slope_follows_clausius_clapeyron",
+    "test_increases_with_temperature"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m06",
+  "case": "L06",
+  "given": "buggy",
+  "tests": 10,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 8,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_variance_bias_corrected",
+    "test_ci_bias_corrected"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_osd",
+    "test_chao1_both_versions",
+    "test_chao1_without_doubletons_or_singletons",
+    "test_variance_uncorrected",
+    "test_ci_uncorrected",
+    "test_ci_without_doubletons",
+    "test_ci_without_singletons",
+    "test_ci_collapses_when_estimate_equals_observed"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_variance_bias_corrected": "10.11111111111111",
+   "test_ci_bias_corrected": "(7.2214561639653665, 25.062265363837703)"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m07",
+  "case": "L03",
+  "given": "buggy",
+  "tests": 9,
+  "green_on_given": false,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_null_proportions_are_the_constrained_maximum_likelihood",
+    "test_statistic_for_nonzero_value",
+    "test_statistic_is_zero_when_value_is_the_observed_difference",
+    "test_swapping_samples_changes_only_the_sign"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_equal_proportions_hypothesis",
+    "test_small_sample_correction",
+    "test_one_sided_alternatives",
+    "test_null_proportions_differ_by_value",
+    "test_tuple_result"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_null_proportions_are_the_constrained_maximum_likelihood": "(0.42076489611411794, 0.40948038250147323)",
+   "test_statistic_for_nonzero_value": "1.8890664343542114",
+   "test_statistic_is_zero_when_value_is_the_observed_difference": "0.659819841880506",
+   "test_swapping_samples_changes_only_the_sign": "(1.8890664343542114, -1.8856729068590883)"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m08",
+  "case": "L01",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_index_one_short_sentence",
+    "test_index_two_sentences"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_count_letters",
+    "test_count_words",
+    "test_count_sentences",
+    "test_ratios",
+    "test_index_weight_of_letters",
+    "test_index_of_empty_text"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_index_one_short_sentence": "(-3.623333333333335, -4.073333333333334)",
+   "test_index_two_sentences": "(7.0440000000000005, 6.504000000000001)"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m09",
+  "case": "L05",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 3,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_small_document",
+    "test_types_with_the_same_count",
+    "test_one_word_repeated",
+    "test_zero_counts_and_order_do_not_matter"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_all_words_different_gives_zero",
+    "test_more_repetition_gives_larger_k",
+    "test_unknown_measure_raises"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m10",
+  "case": "W02",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_tke_three_different_components",
+    "test_tke_only_v",
+    "test_tke_only_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_perturbation",
+    "test_tke_only_u",
+    "test_tke_isotropic",
+    "test_tke_from_perturbations",
+    "test_tke_does_not_depend_on_mean_wind"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_tke_three_different_components": "4.5",
+   "test_tke_only_v": "1.0",
+   "test_tke_only_w": "0.0"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m11",
+  "case": "W03",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_mean_above_threshold_minimum_below",
+    "test_sum_over_days",
+    "test_continuous_between_the_cases"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_day_below_threshold",
+    "test_mean_below_threshold_maximum_above",
+    "test_whole_day_above_threshold",
+    "test_other_threshold"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m12",
+  "case": "W01",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_voltages_at_half_irradiance"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_reference_conditions_return_the_rated_values",
+    "test_currents_at_half_irradiance",
+    "test_temperature_coefficients",
+    "test_irradiance_dependence_of_voltage_coefficients",
+    "test_no_light",
+    "test_voltage_is_never_negative"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m13",
+  "case": "L08",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_initiation_free_energy",
+    "test_tm_of_a_12mer"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_nearest_neighbor_free_energies",
+    "test_tm_with_own_table_and_concentrations",
+    "test_reversed_key_is_found",
+    "test_sequence_spelling_does_not_matter",
+    "test_rna_strand_matters",
+    "test_higher_concentration_raises_tm"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_initiation_free_energy": "4.784395",
+   "test_tm_of_a_12mer": "(36.53303930609428, 41.60890889136334)"
+  }
+ },
+ {
+  "tester": "t23",
+  "way": "A",
+  "module": "m14",
+  "case": "L02",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_carbonic_acid",
+    "test_phosphoric_acid_ratios"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_half_dissociated_at_pka",
+    "test_monoprotic_acid",
+    "test_fractions_sum_to_one",
+    "test_order_of_pka_does_not_matter",
+    "test_missing_pka_values_return_none"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m01",
+  "case": "L04",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 4,
+  "broken": 1,
+  "names": {
+   "REVEALS": [
+    "test_density_scale_matches_integral_of_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_w_is_linear_in_redshift",
+    "test_defaults_are_a_cosmological_constant",
+    "test_density_scale_is_one_today",
+    "test_density_scale_constant_w"
+   ],
+   "BROKEN": [
+    "test_density_scale_worked_value_with_wz"
+   ]
+  },
+  "messages": {
+   "test_density_scale_worked_value_with_wz": "3.4001939105276313",
+   "test_density_scale_matches_integral_of_w": "(-0.9, 0.2, 0.5, 1.9443322409954242, 1.1952560946472521)"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m02",
+  "case": "W06",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_minus_10_at_30_kmh",
+    "test_one_kmh_gives_sum_of_coefficients"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_minus_20_at_20_kmh",
+    "test_zero_at_10_kmh",
+    "test_minus_40_at_60_kmh",
+    "test_stronger_wind_feels_colder"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m03",
+  "case": "W05",
+  "given": "buggy",
+  "tests": 5,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_30_degrees_dew_point_15",
+    "test_30_degrees_dew_point_25",
+    "test_equals_air_temperature_when_vapour_pressure_is_10_hpa"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_one_degree_warmer_air_adds_one_degree",
+    "test_effect_of_dew_point_at_fixed_temperature"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_30_degrees_dew_point_15": "29.53092201222404",
+   "test_30_degrees_dew_point_25": "37.90640717228797",
+   "test_equals_air_temperature_when_vapour_pressure_is_10_hpa": "20.55903499162315"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m04",
+  "case": "W07",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_three_quarter_powers",
+    "test_equal_properties_are_unchanged_for_every_power",
+    "test_power_mean_increases_with_r"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_documented_example",
+    "test_arithmetic_and_harmonic_mean",
+    "test_half_powers",
+    "test_three_halves_powers",
+    "test_general_powers"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m05",
+  "case": "W04",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_freezing_point",
+    "test_room_temperature",
+    "test_hot_air",
+    "test_boiling_point"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_supercooled_water",
+    "test_increases_with_temperature"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m06",
+  "case": "L06",
+  "given": "buggy",
+  "tests": 10,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 8,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_variance_bias_corrected_equation_6",
+    "test_ci_bias_corrected"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_osd_counts",
+    "test_chao1_bias_corrected",
+    "test_chao1_uncorrected",
+    "test_chao1_uncorrected_falls_back_without_doubletons",
+    "test_ci_uncorrected",
+    "test_ci_without_doubletons",
+    "test_ci_without_singletons",
+    "test_negative_counts_are_rejected"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_variance_bias_corrected_equation_6": "10.11111111111111",
+   "test_ci_bias_corrected": "8.221456163965366"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m07",
+  "case": "L03",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_null_difference_equal_to_observed_difference",
+    "test_nonzero_null_uses_constrained_maximum_likelihood"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_equal_proportions_null",
+    "test_without_correction",
+    "test_one_sided_pvalues",
+    "test_swapping_samples_flips_the_sign",
+    "test_invalid_alternative"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_null_difference_equal_to_observed_difference": "0.3505154097095205",
+   "test_nonzero_null_uses_constrained_maximum_likelihood": "(0.2, 0.16290095437994534)"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m08",
+  "case": "L01",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_index_one_sentence",
+    "test_index_two_sentences"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_count_words",
+    "test_count_letters",
+    "test_count_sentences",
+    "test_very_short_sentences_are_not_counted",
+    "test_ratios",
+    "test_index_of_empty_text"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_index_one_sentence": "4.077777777777772",
+   "test_index_two_sentences": "-4.150000000000002"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m09",
+  "case": "L05",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_small_document",
+    "test_repeated_counts",
+    "test_one_word_repeated",
+    "test_zeros_and_order_do_not_matter"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_all_words_different",
+    "test_unknown_measure"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m10",
+  "case": "W02",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_tke_all_components",
+    "test_tke_only_v",
+    "test_tke_only_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_perturbation",
+    "test_tke_only_u",
+    "test_tke_isotropic",
+    "test_steady_wind_has_no_tke",
+    "test_perturbation_flag_keeps_the_mean"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_tke_all_components": "4.5",
+   "test_tke_only_v": "4.0",
+   "test_tke_only_w": "0.0"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m11",
+  "case": "W03",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 3,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_mean_above_threshold_min_below",
+    "test_sum_over_days",
+    "test_other_threshold",
+    "test_branches_meet_at_their_borders"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_day_below_threshold",
+    "test_mean_below_threshold_max_above",
+    "test_whole_day_above_threshold"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m12",
+  "case": "W01",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_voltages_at_half_irradiance",
+    "test_voltage_coefficients_depend_on_irradiance"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_reference_conditions_return_reference_values",
+    "test_currents_at_half_irradiance",
+    "test_temperature_coefficients_at_full_irradiance",
+    "test_power_is_current_times_voltage",
+    "test_no_light"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m13",
+  "case": "L08",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_initiation_free_energy",
+    "test_tm_default_table"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_neighbour_free_energies",
+    "test_tm_own_table",
+    "test_strand_concentrations",
+    "test_rna_dna_and_lower_case_letters",
+    "test_strand_direction_matters",
+    "test_missing_neighbour"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_initiation_free_energy": "4.784395",
+   "test_tm_default_table": "36.53303930609428"
+  }
+ },
+ {
+  "tester": "t21",
+  "way": "A",
+  "module": "m14",
+  "case": "L02",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_bicarbonate",
+    "test_second_pka"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_documented_example",
+    "test_half_dissociated_at_pka",
+    "test_phosphoric_acid_sums_to_one",
+    "test_phosphate_ratio_follows_henderson_hasselbalch",
+    "test_order_of_pka_does_not_matter",
+    "test_missing_pka_returns_none"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m01",
+  "case": "L04",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_density_scale_with_evolution",
+    "test_density_scale_matches_integral_of_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_defaults_are_a_cosmological_constant",
+    "test_w_is_linear_in_z",
+    "test_density_scale_is_one_today",
+    "test_density_scale_constant_w"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m02",
+  "case": "W06",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_minus_10_at_20_kmh",
+    "test_minus_20_at_30_kmh",
+    "test_minus_40_at_60_kmh",
+    "test_temperature_slope"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_zero_celsius",
+    "test_more_wind_feels_colder"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_minus_10_at_20_kmh": "",
+   "test_minus_20_at_30_kmh": "",
+   "test_minus_40_at_60_kmh": "",
+   "test_temperature_slope": ""
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m03",
+  "case": "W05",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_30_degrees_dew_point_15",
+    "test_30_degrees_dew_point_25",
+    "test_25_degrees_dew_point_10",
+    "test_dew_point_zero_celsius"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_air_temperature_adds_one_to_one",
+    "test_rises_with_dew_point"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m04",
+  "case": "W07",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_three_quarters_exponent",
+    "test_equal_properties_give_that_property"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_docstring_example",
+    "test_arithmetic_and_harmonic_mean",
+    "test_general_exponents",
+    "test_half_exponents",
+    "test_three_halves_exponents",
+    "test_minus_three_quarters_exponent"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_three_quarters_exponent": "",
+   "test_equal_properties_give_that_property": "r = 0.75 gives 2.9879109337477217"
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m05",
+  "case": "W04",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 5,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_triple_point",
+    "test_20_degrees",
+    "test_25_degrees",
+    "test_40_degrees",
+    "test_normal_boiling_point"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_rises_with_temperature",
+    "test_rough_size_against_magnus"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_triple_point": "",
+   "test_20_degrees": "",
+   "test_25_degrees": "",
+   "test_40_degrees": "",
+   "test_normal_boiling_point": ""
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m06",
+  "case": "L06",
+  "given": "fixed",
+  "tests": 10,
+  "green_on_given": true,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 9,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_ci_bias_corrected"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_osd",
+    "test_chao1_bias_corrected",
+    "test_chao1_uncorrected",
+    "test_chao1_without_doubletons_or_singletons",
+    "test_ci_uncorrected",
+    "test_ci_without_doubletons",
+    "test_ci_without_singletons",
+    "test_ci_zscore_zero_is_the_estimate",
+    "test_bad_counts_raise"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m07",
+  "case": "L03",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_constrained_estimate_maximises_the_likelihood",
+    "test_nonzero_difference_statistic",
+    "test_null_equal_to_the_observed_difference",
+    "test_swapping_samples_flips_the_sign"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_equal_proportions_null",
+    "test_without_correction_is_the_pooled_z_test",
+    "test_one_sided_p_values",
+    "test_invalid_alternative_raises"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m08",
+  "case": "L01",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_index_one_sentence",
+    "test_index_two_sentences"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_counts_of_a_simple_sentence",
+    "test_contractions_and_hyphens_are_one_word",
+    "test_remove_punctuation",
+    "test_sentences_of_two_words_or_less_are_ignored",
+    "test_ratios",
+    "test_empty_text_gives_zero"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m09",
+  "case": "L05",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 5,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_small_document",
+    "test_one_word_repeated",
+    "test_equal_counts",
+    "test_absent_words_do_not_matter",
+    "test_matches_the_other_form_of_the_formula"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_all_words_different_gives_zero",
+    "test_unknown_measure_raises"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_small_document": "",
+   "test_one_word_repeated": "",
+   "test_equal_counts": "",
+   "test_absent_words_do_not_matter": "",
+   "test_matches_the_other_form_of_the_formula": ""
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m10",
+  "case": "W02",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_tke_from_wind_components",
+    "test_tke_from_perturbations",
+    "test_doubling_perturbations_gives_four_times_the_tke"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_perturbation",
+    "test_perturbation_sums_to_zero",
+    "test_steady_wind_has_no_tke",
+    "test_mean_wind_does_not_matter"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m11",
+  "case": "W03",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_mean_above_threshold",
+    "test_continuous_when_the_mean_crosses_the_threshold"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_cold_day",
+    "test_mean_below_threshold",
+    "test_warm_day",
+    "test_days_are_summed",
+    "test_other_threshold",
+    "test_continuous_when_the_minimum_crosses_the_threshold"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_mean_above_threshold": "",
+   "test_continuous_when_the_mean_crosses_the_threshold": ""
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m12",
+  "case": "W01",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_max_power_voltage_at_low_light"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_reference_conditions",
+    "test_hot_cell_at_full_sun",
+    "test_currents_at_half_sun",
+    "test_open_circuit_voltage_at_half_sun",
+    "test_max_power_voltage_at_half_sun_without_c3",
+    "test_no_light"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_max_power_voltage_at_low_light": "(46.55614958418697, 45.15268580757663)"
+  }
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m13",
+  "case": "L08",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_short_duplex_by_hand",
+    "test_all_neighbors_against_sugimoto_1995",
+    "test_strand_concentrations",
+    "test_typical_probe"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_u_t_case_and_spaces_are_equivalent",
+    "test_rna_strand_matters",
+    "test_custom_table",
+    "test_missing_neighbor_raises"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t22",
+  "way": "A",
+  "module": "m14",
+  "case": "L02",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_carbonate_system_at_ph_8",
+    "test_diprotic_at_the_first_pka",
+    "test_phosphate_at_ph_7_2"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_monoprotic_at_the_pka",
+    "test_monoprotic_henderson_hasselbalch",
+    "test_fractions_sum_to_one",
+    "test_order_of_the_pka_list_does_not_matter",
+    "test_missing_pka_values_give_none"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_carbonate_system_at_ph_8": "",
+   "test_diprotic_at_the_first_pka": "",
+   "test_phosphate_at_ph_7_2": ""
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m01",
+  "case": "L04",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_density_scale_with_evolution_by_hand",
+    "test_density_scale_matches_integral_of_w"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_defaults_are_a_cosmological_constant",
+    "test_w_is_linear_in_z",
+    "test_density_scale_is_one_today",
+    "test_density_scale_constant_w"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m02",
+  "case": "W06",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_minus_10_celsius_30_kmh",
+    "test_temperature_slope"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_zero_celsius_10_kmh",
+    "test_zero_celsius_40_kmh",
+    "test_effect_of_wind_at_minus_20",
+    "test_stronger_wind_feels_colder"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_minus_10_celsius_30_kmh": "-19.430498033387728",
+   "test_temperature_slope": "1.242132000381222"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m03",
+  "case": "W05",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 4,
+  "locks": 0,
+  "silent": 2,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_published_table_30_15",
+    "test_published_table_30_25",
+    "test_dew_point_at_freezing",
+    "test_equals_air_temperature_at_10_hpa"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_air_temperature_adds_directly",
+    "test_rises_with_dew_point"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m04",
+  "case": "W07",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_three_quarters",
+    "test_equal_components_give_that_value"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_docstring_example",
+    "test_arithmetic_and_harmonic_mean",
+    "test_general_exponent",
+    "test_half_powers",
+    "test_three_halves_powers",
+    "test_minus_three_quarters"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_three_quarters": "8.556152892610768",
+   "test_equal_components_give_that_value": "(0.75, 4.756828460010884)"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m05",
+  "case": "W04",
+  "given": "buggy",
+  "tests": 6,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 3,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_triple_point",
+    "test_20_degrees",
+    "test_100_degrees"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_ratio_30_to_20_degrees",
+    "test_relative_slope_at_25_degrees",
+    "test_rises_with_temperature"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_triple_point": "6.09606815045695",
+   "test_20_degrees": "23.302335595937752",
+   "test_100_degrees": "1007.8428907345218"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m06",
+  "case": "L06",
+  "given": "fixed",
+  "tests": 10,
+  "green_on_given": true,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 9,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_ci_bias_corrected"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_osd",
+    "test_chao1_bias_corrected",
+    "test_chao1_uncorrected",
+    "test_chao1_uncorrected_needs_doubletons",
+    "test_ci_uncorrected",
+    "test_ci_without_doubletons",
+    "test_ci_single_singleton_is_a_point",
+    "test_ci_without_singletons_centre",
+    "test_bad_counts_raise"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m07",
+  "case": "L03",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 4,
+  "broken": 1,
+  "names": {
+   "REVEALS": [
+    "test_null_difference_symmetric_case",
+    "test_null_estimates_maximise_the_likelihood",
+    "test_swapping_samples_flips_the_sign"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_equal_proportions_null_by_hand",
+    "test_small_sample_correction",
+    "test_one_sided_pvalues",
+    "test_invalid_alternative_raises"
+   ],
+   "BROKEN": [
+    "test_symmetric_small_samples_are_not_nan"
+   ]
+  },
+  "messages": {
+   "test_symmetric_small_samples_are_not_nan": "nan"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m08",
+  "case": "L01",
+  "given": "fixed",
+  "tests": 8,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_index_two_sentences",
+    "test_index_one_sentence"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_count_letters_ignores_spaces_and_punctuation",
+    "test_count_words_contractions_and_hyphens",
+    "test_count_sentences",
+    "test_short_sentences_are_not_counted",
+    "test_ratios",
+    "test_empty_text"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m09",
+  "case": "L05",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_mixed_counts",
+    "test_one_word_repeated",
+    "test_absent_words_do_not_matter"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_all_words_different",
+    "test_difference_between_documents_of_same_size",
+    "test_order_does_not_matter",
+    "test_unknown_measure_raises"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_mixed_counts": "499.9999999999999",
+   "test_one_word_repeated": "0.0",
+   "test_absent_words_do_not_matter": "1500.0"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m10",
+  "case": "W02",
+  "given": "fixed",
+  "tests": 6,
+  "green_on_given": true,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_tke_removes_the_mean",
+    "test_tke_from_perturbations"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_perturbation",
+    "test_perturbation_of_constant_series",
+    "test_perturbation_flag_keeps_the_mean",
+    "test_tke_quadratic_in_speed"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m11",
+  "case": "W03",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 0,
+  "locks": 2,
+  "silent": 5,
+  "broken": 0,
+  "names": {
+   "REVEALS": [],
+   "LOCKS": [
+    "test_mean_above_threshold",
+    "test_days_are_summed"
+   ],
+   "SILENT": [
+    "test_cold_day",
+    "test_day_fully_above_threshold",
+    "test_mean_below_threshold",
+    "test_other_threshold",
+    "test_mean_equal_to_threshold"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m12",
+  "case": "W01",
+  "given": "buggy",
+  "tests": 7,
+  "green_on_given": false,
+  "reveals": 1,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_max_power_voltage_at_half_irradiance"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_reference_conditions",
+    "test_currents_at_half_irradiance",
+    "test_temperature_coefficients",
+    "test_open_circuit_voltage_at_half_irradiance",
+    "test_irradiance_dependent_voltage_coefficients",
+    "test_no_light"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_max_power_voltage_at_half_irradiance": "(47.3253459048567, 46.90016035108056)"
+  }
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m13",
+  "case": "L08",
+  "given": "fixed",
+  "tests": 7,
+  "green_on_given": true,
+  "reveals": 3,
+  "locks": 0,
+  "silent": 4,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_four_bases_by_hand",
+    "test_poly_u_and_poly_a_differ",
+    "test_strand_concentrations"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_u_t_and_lower_case_are_the_same",
+    "test_own_table",
+    "test_missing_table_entry_raises",
+    "test_gc_rich_melts_higher"
+   ],
+   "BROKEN": []
+  },
+  "messages": {}
+ },
+ {
+  "tester": "t24",
+  "way": "A",
+  "module": "m14",
+  "case": "L02",
+  "given": "buggy",
+  "tests": 8,
+  "green_on_given": false,
+  "reveals": 2,
+  "locks": 0,
+  "silent": 6,
+  "broken": 0,
+  "names": {
+   "REVEALS": [
+    "test_carbonate_at_first_pka",
+    "test_bicarbonate_dominates_between_pkas"
+   ],
+   "LOCKS": [],
+   "SILENT": [
+    "test_monoprotic_at_pka",
+    "test_monoprotic_one_unit_above_pka",
+    "test_equal_pkas",
+    "test_fractions_sum_to_one",
+    "test_order_of_pka_list_does_not_matter",
+    "test_missing_pkas_give_none"
+   ],
+   "BROKEN": []
+  },
+  "messages": {
+   "test_carbonate_at_first_pka": "[0.9997906181403344, 0.00010469092983281987, 0.00010469092983281987]",
+   "test_bicarbonate_dominates_between_pkas": "0.005069014008904842"
+  }
+ }
+]

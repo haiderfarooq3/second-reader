@@ -1,0 +1,24 @@
+{
+  "id": "W01",
+  "package": "pvlib-python",
+  "licence": "BSD-3-Clause",
+  "fix": "https://github.com/pvlib/pvlib-python/pull/2019",
+  "issue": "https://github.com/pvlib/pvlib-python/issues/2016",
+  "year": 2024,
+  "release_with_fix": "v0.10.5",
+  "what_was_wrong": "The fifth point of the I-V curve, Ixx, was corrected for temperature with the short-circuit coefficient aIsc instead of the maximum-power coefficient aImp.",
+  "kind_of_mistake": "wrong coefficient (two similar names mixed up)",
+  "error_at_normal_input": "0.5 % too high at 1100 W/m2 and 50 degC cell temperature, 0.9 % at 800 W/m2 and 65 degC, 3.2 % when aImp is -0.0004 per degC (65 degC). Zero at 25 degC, so a test at reference conditions can't see it.",
+  "docstring_shows_formula": false,
+  "standalone_changes": [
+    "single numbers only instead of numpy arrays, math instead of numpy; the NaN and zero-irradiance rules of the original are kept",
+    "returns a plain dict instead of an OrderedDict or pandas DataFrame",
+    "Boltzmann constant and elementary charge written as numbers (exact SI values, same as scipy.constants)",
+    "docstring without cross references to other functions of the package",
+    "removed a comment in the original next to the Ixx line that said the report's Ixx equation has a typo (mixes up Aisc and Aimp); so the code used aIsc on purpose, and the comment would have given the answer away"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the change in the pull request. Equation 10 in the Sandia report says aImp. The project's own new test value 3.46796463 equals equation 10 at 1100 W/m2 and 50 degC with these module coefficients.",
+  "checked": "07:58, buggy misses 4 of 4, fixed meets 4 of 4",
+  "old_tests": "The project's own test had the wrong number built in: 3.48660728 for Ixx, which became 3.46796463 with the fix."
+}

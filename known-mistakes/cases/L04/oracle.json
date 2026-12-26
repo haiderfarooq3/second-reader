@@ -1,0 +1,20 @@
+[
+  {
+    "call": "w0wzCDM(w0=-0.9, wz=0.1).de_density_scale(0.3)",
+    "expected": 1.0941743,
+    "tolerance": 0.0001,
+    "how": "From rho(z)/rho(0) = (1+z)^(3(1+w0-w')) exp(3 w' z). Exponent of (1+z): 3*(1 - 0.9 - 0.1) = 0, so the power is 1. exp(3*0.1*0.3) = exp(0.09) = 1 + 0.09 + 0.00405 + 0.0001215 + 0.0000027 = 1.0941743."
+  },
+  {
+    "call": "w0wzCDM(w0=-0.9, wz=0.2).de_density_scale(0.5)",
+    "expected": 1.195256,
+    "tolerance": 0.0001,
+    "how": "Exponent of (1+z): 3*(1 - 0.9 - 0.2) = -0.3. ln(1.5) = 0.4054651, times -0.3 = -0.1216395. 3 w' z = 3*0.2*0.5 = 0.3. Sum 0.1783605. exp(0.1783605) = 1.195256. Same value from the integral 3 * int_0^0.5 (0.1 + 0.2 z)/(1 + z) dz evaluated numerically."
+  },
+  {
+    "call": "w0wzCDM(w0=-1.0, wz=0.5).de_density_scale(1.0)",
+    "expected": 1.584516,
+    "tolerance": 0.0001,
+    "how": "Exponent of (1+z): 3*(1 - 1 - 0.5) = -1.5, 2^-1.5 = 0.35355339. 3 w' z = 1.5, exp(1.5) = 4.48168907. Product 1.584516. Same value from the integral 3 * int_0^1 0.5 z/(1 + z) dz = 1.5 (1 - ln 2) = 0.4602793, exp(0.4602793) = 1.584516."
+  }
+]

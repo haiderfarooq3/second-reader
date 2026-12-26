@@ -1,0 +1,17 @@
+{
+  "id": "L04",
+  "package": "astropy",
+  "licence": "BSD 3-Clause (stated in the file header)",
+  "fix": "https://github.com/astropy/astropy/pull/14991",
+  "issue": "No separate issue read. The change note in the pull request says: The exponent in wowzCDM.de_density_scale has been corrected to 3, from -3.",
+  "year": 2023,
+  "release_with_fix": "5.3.1 (file read at that tag)",
+  "what_was_wrong": "The exponential in the dark energy density had the wrong sign, exp(-3 wz z) instead of exp(+3 wz z).",
+  "kind_of_mistake": "wrong sign",
+  "size_of_error": "0.656 instead of 1.195 (45% too low) at z = 0.5 with w0 = -0.9 and wz = 0.2. Factor 20 at z = 1 with wz = 0.5. No error for wz = 0.",
+  "docstring_shows_formula": "Yes, but with the same wrong sign, so the docstring agrees with the wrong code. The fix changed both. The docstring of the class gives w(z) = w0 + wz z, from which the right sign can be derived.",
+  "changes_for_standalone": "Small class with only w0 and wz instead of the full cosmology class; numpy exp replaced by math.exp; scalars only. The fix also added the literature reference (Linder 2003) to the docstring; it is left out of both files so that it gives nothing away.",
+  "confidence": "high",
+  "confidence_reason": "Diff and fixed release read, formula read in the paper, check values confirmed by integrating the general equation numerically.",
+  "checked": "07:48, buggy misses 3 of 3, fixed meets 3 of 3"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "W02",
+  "package": "MetPy",
+  "licence": "BSD-3-Clause",
+  "fix": "https://github.com/Unidata/MetPy/pull/3757",
+  "issue": "https://github.com/Unidata/MetPy/issues/3756",
+  "year": 2025,
+  "release_with_fix": "v1.7.0",
+  "what_was_wrong": "The function took the square root of the summed velocity variances before halving, so it returned half of a velocity (m/s) and not the turbulence kinetic energy (m2/s2).",
+  "kind_of_mistake": "extra square root, wrong unit of the result",
+  "error_at_normal_input": "Light turbulence (variances adding up to 0.24 m2/s2): 0.244 instead of 0.1195, twice too high. Strong turbulence (variances adding up to 60 m2/s2): 3.87 instead of 30, almost eight times too low. Right by accident when the variances add up to exactly 1.",
+  "docstring_shows_formula": "yes, but the docstring had the same mistake as the code (the square root), so it doesn't give the answer away",
+  "standalone_changes": [
+    "one plain list per wind component instead of numpy arrays, so the axis argument is gone",
+    "math.sqrt instead of numpy.sqrt",
+    "the reference label in the docstring is written out as Garratt (1994)"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the change in the pull request and the source of the version before it (v1.6.3). Stull's textbook gives the formula without a root. The old test of the project had the wrong value 0.5 * sqrt(2 + 2 + 8) built in, so its tests passed.",
+  "checked": "07:58, buggy misses 3 of 3, fixed meets 3 of 3",
+  "old_tests": "The project's own test had the wrong number built in: sqrt(12)/2 = 1.73, where the formula gives 6."
+}

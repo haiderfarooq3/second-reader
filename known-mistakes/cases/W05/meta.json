@@ -1,0 +1,21 @@
+{
+  "id": "W05",
+  "package": "thermofeel (ECMWF)",
+  "licence": "Apache-2.0",
+  "fix": "https://github.com/ecmwf/thermofeel/commit/19dda4ed3d2cd63f6e15d65566ff12b3f1480fd1",
+  "issue": "none found; the commit message says: Changing a bug in the humidex index. The errors should be small introduced by this.",
+  "year": 2023,
+  "release_with_fix": "2.0.0 (fix committed 2023-04-17; the bug is in release 1.3.0)",
+  "what_was_wrong": "The vapour pressure formula used the air temperature where it needs the freezing point, 1/T instead of 1/273.15.",
+  "kind_of_mistake": "variable used in place of a constant",
+  "error_at_normal_input": "30 degC with a dew point of 15 degC: 25.8 instead of 34.0. 35 degC with a dew point of 25 degC: 31.3 instead of 47.4, so a dangerously hot day reads like a mild one. 25.8 is a believable temperature, but a careful reader would notice that humidex can't be below the air temperature in humid heat.",
+  "docstring_shows_formula": false,
+  "standalone_changes": [
+    "math.exp instead of numpy.exp, single numbers instead of arrays",
+    "release 2.0.0 also uses 273.16 instead of 273.15 and returns kelvin; this case keeps the version right after the fix commit"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the commit and the source of release 1.3.0. The formula of the Canadian weather service has 1/273.15.",
+  "checked": "07:58, buggy misses 3 of 3, fixed meets 3 of 3",
+  "old_tests": "The test in release 1.3.0 compared the function with a saved file to 6 decimals, and the line that writes that file from the function's own output is still there as a comment. So the test could only confirm the wrong numbers."
+}

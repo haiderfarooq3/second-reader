@@ -1,0 +1,26 @@
+[
+  {
+    "call": "cooling_degree_days_approximation([24.0], [12.0], [18.0], 22.0)",
+    "expected": 0.5,
+    "tolerance": 0.001,
+    "how": "Table 1 in Deroubaix et al. 2021 with Tbase = 22 degC. Tmean 18 <= 22 < Tmax 24 is a mostly cold day, so CDD = (Tmax - Tbase)/4 = (24 - 22)/4 = 0.5."
+  },
+  {
+    "call": "cooling_degree_days_approximation([20.0, 24.0, 28.0, 30.0], [10.0, 12.0, 18.0, 23.0], [15.0, 18.0, 23.0, 26.0], 22.0)",
+    "expected": 6.5,
+    "tolerance": 0.001,
+    "how": "Table 1 in Deroubaix et al. 2021 with Tbase = 22 degC, one day of each kind. Day 1: Tmax 20 <= 22, CDD = 0. Day 2: Tmean 18 <= 22 < 24, CDD = (24 - 22)/4 = 0.5. Day 3: Tmin 18 < 22 < Tmean 23, CDD = (28 - 22)/2 - (22 - 18)/4 = 3 - 1 = 2. Day 4: Tmin 23 >= 22, CDD = 26 - 22 = 4. Sum 6.5."
+  },
+  {
+    "call": "cooling_degree_days_approximation([19.0, 21.0], [9.0, 13.0], [14.0, 17.0])",
+    "expected": 1.0,
+    "tolerance": 0.001,
+    "how": "Same table with the default base temperature 18 degC. Both days are mostly cold: (19 - 18)/4 = 0.25 and (21 - 18)/4 = 0.75, together 1.0."
+  },
+  {
+    "call": "cooling_degree_days_approximation([26.0], [10.0], [18.0])",
+    "expected": 2.0,
+    "tolerance": 0.001,
+    "how": "Same table, base temperature 18 degC, mean exactly at the base: Tmean <= Tbase < Tmax, so CDD = (26 - 18)/4 = 2.0."
+  }
+]

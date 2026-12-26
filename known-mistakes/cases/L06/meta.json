@@ -1,0 +1,17 @@
+{
+  "id": "L06",
+  "package": "scikit-bio",
+  "licence": "Modified BSD (stated in the file header)",
+  "fix": "https://github.com/scikit-bio/scikit-bio/pull/2695",
+  "issue": "None found; the pull request explains the change.",
+  "year": 2026,
+  "release_with_fix": "Not in 0.7.4 (21 September 2026), the newest release on 24 December 2026. According to the note in the fix (commit 1872c80815fba2494666f38c40365767a1d8a3cb of 2 December 2026) it will be in 0.7.5.",
+  "what_was_wrong": "The coefficient of the fourth-order term in the variance of the classic Chao1 estimate was 0.24 instead of 1/4.",
+  "kind_of_mistake": "wrong coefficient",
+  "size_of_error": "Upper confidence limit 139.99 instead of 141.24 (0.9%), standard error 22.94 instead of 23.17 (1%). Smallest error of the set and completely plausible.",
+  "docstring_shows_formula": "No. The docstring only names the equation number in the EstimateS manual.",
+  "changes_for_standalone": "numpy replaced by math; the input check is reduced to non-negative integers; the variance branch for samples without singletons is left out because chao1_ci never reaches it; literature links and the See Also sections removed. The version note that the fix added to the docstring is left out. About 55 lines of code without docstrings.",
+  "confidence": "high",
+  "confidence_reason": "Diff and old source read, fixed line seen on the main branch. A published worked example (StatsDirect) prints the standard error with 6 decimals and separates the two versions. Only bias_corrected=False is affected, the default path is right in both versions.",
+  "checked": "07:48, buggy misses 4 of 4, fixed meets 4 of 4"
+}

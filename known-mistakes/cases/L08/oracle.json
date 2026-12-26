@@ -1,0 +1,26 @@
+[
+  {
+    "call": "Tm_NN('AGGUC', dnac1=2193912, dnac2=2193912)",
+    "expected": 37.0,
+    "tolerance": 1.0,
+    "how": "Example of Carlon and Heim: dG37 = 3.1 - 1.8 - 2.9 - 1.1 - 1.5 = -4.2 kcal/mol. Tm is 37 C when ln k = dG37/(R*310.15) = -4200/(1.987*310.15) = -6.815216, k = 1.096956e-3 mol/L. With equal strands k = c/2, so c = 2.193912e-3 mol/L = 2193912 nM per strand. Tolerance: the published pair values are rounded to 0.1 kcal/mol, which moves Tm by a few tenths of a degree."
+  },
+  {
+    "call": "Tm_NN('GGUUGG', dnac1=226264, dnac2=226264)",
+    "expected": 37.0,
+    "tolerance": 1.0,
+    "how": "Pairs GG, GU, UU, UG, GG: 2.9 + 1.1 + 0.2 + 1.6 + 2.9 = 8.7. dG37 = 3.1 - 8.7 = -5.6 kcal/mol. ln k = -5600/616.268 = -9.086955, k = 1.13132e-4 mol/L, c = 2k = 226264 nM per strand gives Tm = 37 C."
+  },
+  {
+    "call": "Tm_NN('AAGGAAGGAC', dnac1=1.37947, dnac2=1.37947)",
+    "expected": 37.0,
+    "tolerance": 1.0,
+    "how": "Pairs AA, AG, GG, GA, AA, AG, GG, GA, AC: 1.0 + 1.8 + 2.9 + 1.3 + 1.0 + 1.8 + 2.9 + 1.3 + 2.1 = 16.1. dG37 = 3.1 - 16.1 = -13.0 kcal/mol. ln k = -13000/616.268 = -21.094717, k = 6.89733e-10 mol/L, c = 2k = 1.37947 nM per strand gives Tm = 37 C."
+  },
+  {
+    "call": "Tm_NN('CCUUCCUUCC', dnac1=2406.62, dnac2=2406.62)",
+    "expected": 37.0,
+    "tolerance": 1.0,
+    "how": "Pairs CC, CU, UU, UC, CC, CU, UU, UC, CC: 2.1 + 0.9 + 0.2 + 1.5 + 2.1 + 0.9 + 0.2 + 1.5 + 2.1 = 11.5. dG37 = 3.1 - 11.5 = -8.4 kcal/mol. ln k = -8400/616.268 = -13.630433, k = 1.20331e-6 mol/L, c = 2k = 2406.62 nM per strand gives Tm = 37 C."
+  }
+]

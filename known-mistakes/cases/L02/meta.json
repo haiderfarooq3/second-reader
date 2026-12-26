@@ -1,0 +1,17 @@
+{
+  "id": "L02",
+  "package": "pyEQL",
+  "licence": "LGPL (stated in the file header)",
+  "fix": "https://github.com/KingsburyLab/pyEQL/commit/739e9bacc97ae639d333bcab83794905cd722a02",
+  "issue": "No issue found. The changelog entry in the same commit describes the fix.",
+  "year": 2024,
+  "release_with_fix": "0.13.0 (file read at that tag; 0.12.2 has the old code)",
+  "what_was_wrong": "The running product of acidity constants was not reset for each term, so K1 was multiplied in again and the K1*K2 term became K1*K1*K2.",
+  "kind_of_mistake": "accumulator not reset (repeated factor)",
+  "size_of_error": "At pH = pKa2 of a diprotic acid 0.00001 instead of 0.4998 (factor 50,000) for the last species and 0.999 instead of 0.4998 for the middle one. No error for acids with one proton.",
+  "docstring_shows_formula": "Yes, the general formula in the docstring is right while the code is wrong. MARKED as one of the two docstring cases (with L07).",
+  "changes_for_standalone": "Only the function alpha() is kept. The import of the package logger is replaced by the standard logging module and the info message is removed. The examples and one sentence of the docstring are left out of BOTH files, so that they give nothing away. Two parts of the fix that do not change a number for valid input are left out: a stray print() and raising ValueError where the old code logs an error and returns None. Sorting the pKa list is part of the fix and is kept. Two typos in the docstring corrected in both files.",
+  "confidence": "high",
+  "confidence_reason": "Diff and both releases read. The equation is in three independent course texts, and the check values follow from it in a few lines.",
+  "checked": "07:49, buggy misses 4 of 4, fixed meets 4 of 4"
+}

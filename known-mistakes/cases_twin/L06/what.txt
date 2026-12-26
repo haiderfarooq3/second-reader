@@ -1,0 +1,1 @@
+power 3 instead of 4 in the default variance

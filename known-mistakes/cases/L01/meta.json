@@ -1,0 +1,17 @@
+{
+  "id": "L01",
+  "package": "textstat",
+  "licence": "MIT (licence file read)",
+  "fix": "https://github.com/textstat/textstat/commit/b607e5f3b111a6136253560b52f36c54a30c8613",
+  "issue": "https://github.com/textstat/textstat/issues/222",
+  "year": 2026,
+  "release_with_fix": "Not in 0.7.13, the newest normal release on 24 December 2026. The fix was committed on 2 October 2026; a release candidate, 1.0.0rc1, came out on 22 December.",
+  "what_was_wrong": "The coefficient of the letters term was 0.058 instead of 0.0588, so a digit of the published constant was lost.",
+  "kind_of_mistake": "wrong constant (dropped digit)",
+  "size_of_error": "8.45 instead of 8.81 (4%) for a grade 9 sentence, 22.92 instead of 23.52 for a hard text. Always too low by 0.0008 * L, about 0.3 to 0.6 of a grade. Looks completely plausible.",
+  "docstring_shows_formula": "Yes, but with the same wrong constant 0.058, so the docstring agrees with the wrong code. The fix changed both.",
+  "changes_for_standalone": "Helper functions from six small files put into one file; caching decorator, type hints and unused options (split_contractions, split_hyphens) removed; helper docstrings shortened. The fix also corrected the spelling Coleman-Liaux to Coleman-Liau in the docstring; that is kept as part of the fix.",
+  "confidence": "high",
+  "confidence_reason": "Diff, issue and main branch read. Published example with a grade (Harvard CS50) separates the two versions, and the hand counts agree.",
+  "checked": "07:48, buggy misses 4 of 4, fixed meets 4 of 4"
+}

@@ -1,0 +1,1 @@
+number of word types where the number of words belongs

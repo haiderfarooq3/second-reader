@@ -1,0 +1,32 @@
+[
+  {
+    "call": "calculate_wind_chill(263.15, 10.0)",
+    "expected": -20.303,
+    "tolerance": 0.1,
+    "how": "Own calculation from the formula of Environment and Climate Change Canada. T = -10 degC, V = 10 m/s = 36 km/h, V^0.16 = 1.774224. W = 13.12 - 6.215 - 11.37*1.774224 - 0.3965*10*1.774224 = 13.12 - 6.215 - 20.1729 - 7.0348 = -20.303."
+  },
+  {
+    "call": "calculate_wind_chill(263.15, 5.0)",
+    "expected": -17.447,
+    "tolerance": 0.1,
+    "how": "Same formula. T = -10 degC, V = 18 km/h, V^0.16 = 1.587975. W = 13.12 - 6.215 - 18.0553 - 6.2963 = -17.447."
+  },
+  {
+    "call": "calculate_wind_chill(253.15, 15.0)",
+    "expected": -35.848,
+    "tolerance": 0.1,
+    "how": "Same formula. T = -20 degC, V = 54 km/h, V^0.16 = 1.893142. W = 13.12 - 12.43 - 21.5250 - 15.0126 = -35.848."
+  },
+  {
+    "call": "calculate_wind_chill(243.15, 15.0)",
+    "expected": -49.569,
+    "tolerance": 0.1,
+    "how": "Same formula. T = -30 degC, V = 54 km/h, V^0.16 = 1.893142. W = 13.12 - 18.645 - 21.5250 - 22.5189 = -49.569."
+  },
+  {
+    "call": "calculate_wind_chill(268.15, 3.0)",
+    "expected": -9.527,
+    "tolerance": 0.1,
+    "how": "Same formula. T = -5 degC, V = 10.8 km/h, V^0.16 = 1.463348. W = 13.12 - 3.1075 - 16.6383 - 2.9011 = -9.527."
+  }
+]

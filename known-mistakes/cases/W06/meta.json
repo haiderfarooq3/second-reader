@@ -1,0 +1,21 @@
+{
+  "id": "W06",
+  "package": "thermofeel (ECMWF)",
+  "licence": "Apache-2.0",
+  "fix": "https://github.com/ecmwf/thermofeel/commit/12a0c3dba2",
+  "issue": "none found; the release notes of 2.0.0 say: fixed calculate_wind_chill wind speed in km/h and operation symbols in main formula",
+  "year": 2023,
+  "release_with_fix": "2.0.0 (the bug is in release 1.3.0)",
+  "what_was_wrong": "Two mistakes in one line. The wind was converted to miles per hour, but the constants need km/h. And the last term, 0.3965 * T * V^0.16, was written as 0.3965 + T + V^0.16.",
+  "kind_of_mistake": "wrong unit factor and wrong operators",
+  "error_at_normal_input": "-10 degC and 36 km/h: -19.7 instead of -20.3, half a degree off and completely believable, because the two mistakes nearly cancel around -10 degC. -30 degC and 54 km/h: -53.3 instead of -49.6.",
+  "docstring_shows_formula": false,
+  "standalone_changes": [
+    "removed the numba decorator, single numbers instead of arrays",
+    "the same commit also renamed the variables and returned kelvin instead of degC; that is a change of the interface, so both files here keep the old names and degC"
+  ],
+  "confidence": "high",
+  "confidence_why": "I read the commit, the source of release 1.3.0 and the release notes. The formula and its units (km/h) are in the glossary of the Canadian weather service, the agency the docstring also points to.",
+  "checked": "07:58, buggy misses 5 of 5, fixed meets 5 of 5",
+  "old_tests": "As in W05, the test in release 1.3.0 compared the function with a file of its own output. A later test, before the fix, expected 23.7888 degC for 16.85 degC and 10 m/s, exactly what the wrong formula gives."
+}
